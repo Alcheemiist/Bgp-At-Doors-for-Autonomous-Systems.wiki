@@ -1,5 +1,3 @@
-Welcome to the Bgp-At-Doors-for-Autonomous-Systems wiki!
-
 # RESSOURCE BGP AT DOORS FOR AUTONOMOUS SYSTEMS IS SIMPLE
 
 Certainly, I'll explain each of these networking concepts:
